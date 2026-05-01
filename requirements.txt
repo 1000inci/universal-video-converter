@@ -1,0 +1,17 @@
+# Universal Video Converter - Python Bağımlılıkları
+# Kurulum: pip install -r requirements.txt
+
+# === GUI ve Görüntü İşleme ===
+Pillow>=10.0.0          # Logo ve görsel işleme için (PIL)
+
+# === İsteğe Bağlı (CLI scripti için) ===
+ffmpeg-python>=0.2.0    # FFmpeg Python wrapper (universal_converter.py için)
+
+# === Geliştirici Araçları (İsteğe Bağlı) ===
+# Aşağıdakiler sadece geliştirme için gerekli, normal kullanımda gerekmez:
+# pytest>=7.4.0         # Testler için
+# black>=23.0.0         # Kod formatlama
+# flake8>=6.0.0         # Linting
+
+# NOT: tkinter Python ile gelir, ayrıca yüklemek gerekmez
+# NOT: FFmpeg'i de ayrıca kurmalısınız (https://ffmpeg.org/)
